@@ -1,4 +1,4 @@
-# pleaseR
+# airbyte-work
 
 ## 目的・用途
 印刷向けのまち歩き地図、案内地図、地図柄のグッズ制作などに使えるOpenStreetMap。  
